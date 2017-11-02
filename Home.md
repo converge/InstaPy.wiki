@@ -62,6 +62,19 @@ Bountysource is the funding platform for open-source software. Users can improve
 | [Media max like?](https://github.com/timgrossmann/InstaPy/issues/445) | Autor: [cjsmith015](https://github.com/cjsmith015) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Feature Request - Track all unfollows](https://github.com/timgrossmann/InstaPy/issues/466) | Autor: [jeffreylm](https://github.com/jeffreylm) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Feature request - Run processes asynchronously](https://github.com/timgrossmann/InstaPy/issues/471) | Autor: [jeffreylm](https://github.com/jeffreylm) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Question - FIFO](https://github.com/timgrossmann/InstaPy/issues/524) | Autor: [jeffreylm](https://github.com/jeffreylm) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Automatically upload photos in a given folder periodically](https://github.com/timgrossmann/InstaPy/issues/531) | Autor: [paunocu69](https://github.com/paunocu69) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Only like a photo if it has more than X likes](https://github.com/timgrossmann/InstaPy/issues/532) | Autor: [satiskmar](https://github.com/satiskmar) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Interact with users interacting with specific users/posts](https://github.com/timgrossmann/InstaPy/issues/632) | Autor: [fran6will](https://github.com/fran6will) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Feature Request: Export session data to excel spreadsheet](https://github.com/timgrossmann/InstaPy/issues/634) | Autor: [blakemmw](https://github.com/blakemmw) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Get Email Notification](https://github.com/timgrossmann/InstaPy/issues/639) | Autor: [imewish](https://github.com/imewish) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Likes in Explore Page](https://github.com/timgrossmann/InstaPy/issues/659) | Autor: [ncornejo](https://github.com/ncornejo) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Only unfollow users who don't follow me](https://github.com/timgrossmann/InstaPy/issues/695) | Autor: [ediooo](https://github.com/ediooo) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [https://github.com/timgrossmann/InstaPy/issues/714](Comment by location) | Autor: [JCADC](https://github.com/JCADC) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+
+
+
+
 
 
 #### Priorities:
