@@ -2,15 +2,19 @@
 <img src="https://i.imgur.com/sJzfZsL.jpg" width="300">
 </p>
 
-* [What is InstaPy ?](#what-is-instapy-?)
-* [Who makes InstaPy](#)
-* [How do InstaPy survives](#)
+* [What is InstaPy ?](#what-is-instapy?)
+* [Who makes InstaPy ? ](#who-makes-instapy)
+* [How does InstaPy survives ?](#)
 * [How to propose a Feature Request ?](#)
 * [What is BountySource ?](#)
 
 ### What is InstaPy ?
 
 xxxx xxx xxx xxxxxx xxxx.
+
+### Who makes InstaPy ?
+
+xxx xxxxx.
 
 
 | Feature Request | Author | Priority | Status |
