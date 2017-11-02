@@ -72,6 +72,12 @@ Bountysource is the funding platform for open-source software. Users can improve
 | [Only unfollow users who don't follow me](https://github.com/timgrossmann/InstaPy/issues/695) | Autor: [ediooo](https://github.com/ediooo) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Comment by location](https://github.com/timgrossmann/InstaPy/issues/714) | Autor: [JCADC](https://github.com/JCADC) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Help with Docker Idea](https://github.com/timgrossmann/InstaPy/issues/739) | Autor: [timgrossmann](https://github.com/timgrossmann) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Interact with *Language only*](https://github.com/timgrossmann/InstaPy/issues/765) | Autor: [blakemmw](https://github.com/blakemmw) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [set_lower/upper_postlike_count](https://github.com/timgrossmann/InstaPy/issues/770) | Autor: [uni1783](https://github.com/uni1783) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Interact with newly followed users](https://github.com/timgrossmann/InstaPy/issues/772) | Autor: [mamartins](https://github.com/mamartins) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Multiple Comments On Same Post](https://github.com/timgrossmann/InstaPy/issues/773) | Autor: [remorses](https://github.com/remorses) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Max Comments](https://github.com/timgrossmann/InstaPy/issues/778) | Autor: [Toonix](https://github.com/Toonix) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+
 
 
 
