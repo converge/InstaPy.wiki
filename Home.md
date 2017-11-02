@@ -7,6 +7,7 @@
 * [How does InstaPy survives ?](#how-doesInstaPy-survives-)
 * [How to propose a Feature Request ?](#how-to-propose-a-feature-request-)
 * [What is BountySource ?](#what-is-bountysource-)
+* Feature Requests waiting for help
 
 ### What is InstaPy ?
 
@@ -24,7 +25,7 @@ We need your help here Tim.
 
 Do you have a good idea ? Let's discuss about it, open an [Issue](https://github.com/timgrossmann/InstaPy/issues) and detail your idea! Simon Sinek have a good approach to help us when thinking about something value.
 
-![start-with-why]((https://i.imgur.com/8ldFSXc.jpg)
+![start-with-why](https://i.imgur.com/8ldFSXc.jpg)
 
 ### What is BountySource ?
 
