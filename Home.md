@@ -7,7 +7,7 @@
 * [How does InstaPy survives ?](#how-doesInstaPy-survives-)
 * [How to propose a Feature Request ?](#how-to-propose-a-feature-request-)
 * [What is BountySource ?](#what-is-bountysource-)
-* Feature Requests waiting for help
+* [Feature Requests waiting for help](#)
 
 ### What is InstaPy ?
 
@@ -25,7 +25,7 @@ We need your help here Tim.
 
 Do you have a good idea ? Let's discuss about it, open an [Issue](https://github.com/timgrossmann/InstaPy/issues) and detail your idea! Simon Sinek have a good approach to help us when thinking about something value.
 
-![start-with-why](https://i.imgur.com/8ldFSXc.jpg)
+![start-with-why](https://i.imgur.com/vUkqMXE.jpg)
 
 ### What is BountySource ?
 
@@ -38,8 +38,7 @@ Bountysource is the funding platform for open-source software. Users can improve
 3. Backers can accept or reject the claim.
 4. If accepted, Bountysource pays the bounty to the developer.
 
-
-
+### Feature Requests waiting for programmers
 | Feature Request | Author | Priority | Status |
 |---|---|---|---|
 | [Install InstaPy through pip install instapy](https://github.com/timgrossmann/InstaPy/issues/13) | Autor: [timgrossmann](https://github.com/timgrossmann) | Priority: ![low](https://i.imgur.com/NlhVqGe.png) | (0%) [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
