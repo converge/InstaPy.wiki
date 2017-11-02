@@ -70,7 +70,7 @@ Bountysource is the funding platform for open-source software. Users can improve
 | [Get Email Notification](https://github.com/timgrossmann/InstaPy/issues/639) | Autor: [imewish](https://github.com/imewish) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Likes in Explore Page](https://github.com/timgrossmann/InstaPy/issues/659) | Autor: [ncornejo](https://github.com/ncornejo) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Only unfollow users who don't follow me](https://github.com/timgrossmann/InstaPy/issues/695) | Autor: [ediooo](https://github.com/ediooo) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
-| [https://github.com/timgrossmann/InstaPy/issues/714](Comment by location) | Autor: [JCADC](https://github.com/JCADC) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Comment by location)](https://github.com/timgrossmann/InstaPy/issues/714) | Autor: [JCADC](https://github.com/JCADC) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 
 
 
