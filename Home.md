@@ -4,23 +4,38 @@
 
 * [What is InstaPy ?](#what-is-instapy-)
 * [Who makes InstaPy ? ](#who-makes-instapy-)
-* [How does InstaPy survives ?](#)
-* [How to propose a Feature Request ?](#)
-* [What is BountySource ?](#)
+* [How does InstaPy survives ?](#how-doesInstaPy-survives-)
+* [How to propose a Feature Request ?](#how-to-propose-a-feature-request-)
+* [What is BountySource ?](#what-is-bountysource-)
 
 ### What is InstaPy ?
 
-xxxx xxx xxx xxxxxx xxxx.
+InstaPy is a group of people leaded by Tim Grossmann (autor) that helps each other to develop this Instagram automation tool.
 
-### Who makes InstaPy ?
+### Who is InstaPy ?
 
-xxx xxxxx.
+People all around the world like you and me that likes to code/doc/use InstaPy. Everyday these people are working together to improve it, feel part of it when coding, suggesting, documenting and talking about the tool.
 
 ### How does InstaPy survives ?
 
-### [How to propose a Feature Request ?
+We need your help here Tim.
 
-### [What is BountySource ?
+### How to propose a Feature Request ?
+
+Do you have a good idea ? Let's discuss about it, open an [Issue](https://github.com/timgrossmann/InstaPy/issues) and detail your idea! Simon Sinek have a good approach to help us when thinking about something value.
+
+![start-with-why]((https://i.imgur.com/8ldFSXc.jpg)
+
+### What is BountySource ?
+
+Bountysource is the funding platform for open-source software. Users can improve the open-source projects they love by creating/collecting bounties and pledging to fundraisers.
+
+**How Bounties work:**
+
+1. Users fund bounties on open issues or feature requests they want to see addressed.
+2. Developers create solutions which closes the issue and claim the bounty on Bountysource.
+3. Backers can accept or reject the claim.
+4. If accepted, Bountysource pays the bounty to the developer.
 
 
 
