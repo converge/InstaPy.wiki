@@ -47,7 +47,8 @@ Bountysource is the funding platform for open-source software. Users can improve
 | [Switch from Clarifai API v1 to v2](https://github.com/timgrossmann/InstaPy/issues/97) | Autor: [timgrossmann](https://github.com/timgrossmann) | ![high](https://i.imgur.com/Y9tr9YI.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Create specific logs for each InstaPy file](https://github.com/timgrossmann/InstaPy/issues/225) | Autor: [tibor](https://github.com/tibor) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Modify User Agents for advanced Instagram features](https://github.com/timgrossmann/InstaPy/issues/236) | Autor: [tibor](https://github.com/tibor) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
-| [Auto updater for InstaPy](https://github.com/timgrossmann/InstaPy/issues/237) | Autor: [tibor](https://github.com/tibor) | [low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Auto updater for InstaPy](https://github.com/timgrossmann/InstaPy/issues/237) | Autor: [tibor](https://github.com/tibor) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [like_back?](https://github.com/timgrossmann/InstaPy/issues/241) | Autor: [sunnypatel165](https://github.com/sunnypatel165) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 
 
 #### Priorities:
