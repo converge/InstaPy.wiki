@@ -3,9 +3,9 @@
 | Feature Request | Author | Priority | Status |
 |---|---|---|---|
 | [Install InstaPy through pip install instapy](https://github.com/timgrossmann/InstaPy/issues/13) | Autor: [timgrossmann](https://github.com/timgrossmann) | Priority: ![low](https://i.imgur.com/NlhVqGe.png) | (0%) [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
-| [Language support](https://github.com/timgrossmann/InstaPy/issues/65) | Autor: [tibor](https://github.com/tibor)  | Priority: ![low](https://i.imgur.com/Y9tr9YI.png) | (0%) ![bountysource](https://i.imgur.com/sMAcaqL.png) |
-| [Making the bot harder to identify](https://github.com/timgrossmann/InstaPy/issues/89) | Autor: [AlainPilon](https://github.com/AlainPilon) | Priority: ![low](https://i.imgur.com/NlhVqGe.png) | (0%) ![bountysource](https://i.imgur.com/sMAcaqL.png) |
-| [Switch from Clarifai API v1 to v2](https://github.com/timgrossmann/InstaPy/issues/97) | Autor: [timgrossmann](https://github.com/timgrossmann) | Priority: ![high](https://i.imgur.com/Y9tr9YI.png) | (0%) ![bountysource](https://i.imgur.com/sMAcaqL.png) |
+| [Language support](https://github.com/timgrossmann/InstaPy/issues/65) | Autor: [tibor](https://github.com/tibor)  | Priority: ![low](https://i.imgur.com/Y9tr9YI.png) | (0%) [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Making the bot harder to identify](https://github.com/timgrossmann/InstaPy/issues/89) | Autor: [AlainPilon](https://github.com/AlainPilon) | Priority: ![low](https://i.imgur.com/NlhVqGe.png) | (0%) [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [Switch from Clarifai API v1 to v2](https://github.com/timgrossmann/InstaPy/issues/97) | Autor: [timgrossmann](https://github.com/timgrossmann) | Priority: ![high](https://i.imgur.com/Y9tr9YI.png) | (0%) [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 
 #### Priorities:
 + ![low](https://i.imgur.com/NlhVqGe.png)
