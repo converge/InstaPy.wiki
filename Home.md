@@ -1,4 +1,6 @@
-<img src="https://i.imgur.com/sJzfZsL.jpg" width="300" align="center">
+<p align="center">
+<img src="https://i.imgur.com/sJzfZsL.jpg" width="300">
+</p>
 
 * [What is InstaPy ?](#what-is-instapy-?)
 * [Who makes InstaPy](#)
