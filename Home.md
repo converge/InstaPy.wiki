@@ -8,7 +8,7 @@
 | [Switch from Clarifai API v1 to v2](https://github.com/timgrossmann/InstaPy/issues/97) | Autor: [timgrossmann]
  (https://github.com/timgrossmann) | Priority: ![high](https://i.imgur.com/Y9tr9YI.png) |
 
-* Priorities:
-** ![low](https://i.imgur.com/NlhVqGe.png)
-** ![medium](https://i.imgur.com/y8HJnCS.png)
-** ![high](https://i.imgur.com/Y9tr9YI.png)
+* Priorities: *
+- ![low](https://i.imgur.com/NlhVqGe.png)
+- ![medium](https://i.imgur.com/y8HJnCS.png)
+- ![high](https://i.imgur.com/Y9tr9YI.png)
