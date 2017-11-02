@@ -78,7 +78,7 @@ Bountysource is the funding platform for open-source software. Users can improve
 | [Multiple Comments On Same Post](https://github.com/timgrossmann/InstaPy/issues/773) | [remorses](https://github.com/remorses) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Max Comments](https://github.com/timgrossmann/InstaPy/issues/778) | [Toonix](https://github.com/Toonix) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 | [Feature Dump - Interesting ideas](https://github.com/timgrossmann/InstaPy/issues/820) | [timgrossmann](https://github.com/timgrossmann) | ![low](https://i.imgur.com/NlhVqGe.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
-| [InstaPy statistics](https://github.com/timgrossmann/InstaPy/issues/839) | [converge](https://github.com/converge) | ![high](https://i.imgur.com/Y9tr9YI.png) | 0% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
+| [InstaPy statistics](https://github.com/timgrossmann/InstaPy/issues/839) | [converge](https://github.com/converge) | ![high](https://i.imgur.com/Y9tr9YI.png) | 90% [![bountysource](https://i.imgur.com/sMAcaqL.png)](https://www.bountysource.com/teams/instapy) |
 
 #### Icons:
 + ![low](https://i.imgur.com/NlhVqGe.png)
