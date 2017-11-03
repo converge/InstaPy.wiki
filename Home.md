@@ -8,6 +8,7 @@
 * [How to propose a Feature Request ?](#how-to-propose-a-feature-request-)
 * [What is BountySource ?](#what-is-bountysource-)
 * [Feature Requests needing help](#feature-requests-needing-help)
+* [Let's talk about it ?](#lets)
 
 ### What is InstaPy ?
 
@@ -83,7 +84,7 @@ Bountysource is the funding platform for open-source software. Users can improve
 
 ### Let's talk about it ?
 
-Slack Workspace: ![Slack Workspace]([Slack Workspace](https://i.imgur.com/V3sBWiq.png))
+Slack Workspace: ![Slack Workspace](https://i.imgur.com/V3sBWiq.png)
 
 #### Icons:
 + ![low](https://i.imgur.com/NlhVqGe.png)
