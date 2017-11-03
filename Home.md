@@ -84,7 +84,7 @@ Bountysource is the funding platform for open-source software. Users can improve
 
 ### Let's talk about it ?
 
-Slack Workspace: ![Slack Workspace](https://i.imgur.com/V3sBWiq.png)
+Slack Workspace: [![Slack Workspace](https://i.imgur.com/V3sBWiq.png)](https://join.slack.com/t/instapy/shared_invite/enQtMjYzNTgwMDg3MDEyLTk2NWI0MjY2MTVjYmM2NjFlYjVmMmE0ZjU1OGQ0OWM2MTQwOTc1NTIyOGVhZDEwMTFkYzFmODE5ZWIxZjhjMTQ)
 
 #### Icons:
 + ![low](https://i.imgur.com/NlhVqGe.png)
